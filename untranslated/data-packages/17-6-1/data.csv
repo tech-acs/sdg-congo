@@ -1,0 +1,35 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00292
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0056
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02844
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02936
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00902
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01005
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.2569
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.43588
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.26798
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.00645
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01844
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02654
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.41744
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,178,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.24144
+2009,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,125.0
+2010,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,250.0
+2011,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,1311.0
+2012,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,1392.0
+2013,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,438.0
+2014,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,500.0
+2021,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,15137.0
+2022,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,26306.0
+2023,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,None,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,78398.0
+2021,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,,380.0
+2022,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,1113.0
+2023,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,1641.0
+2009,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,0.0
+2010,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,0.0
+2011,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,0.0
+2022,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,25193.0
+2023,A,0,Agence de Régulation des Postes et des Communications Electroniques,IT_NET_BBNDN,178,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,Entrée d'un nouvel opérateur : GVA,76757.0

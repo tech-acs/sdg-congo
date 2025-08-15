@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Based on women aged 15-49 years married or in union who are currently using any contraceptives.,"DHS 2011-2012. UNFPA Global Database, 2025.",SH_FPL_INFM,178,F,Y15T49,PT,2025-03-10T00:00:00,2011-2012,26.8
+2012,A,0,Based on women aged 15-49 years married or in union who are currently using any contraceptives.,"DHS 2011-2012. UNFPA Global Database, 2024.",SH_FPL_INFMCU,178,F,Y15T49,PT,2025-03-10T00:00:00,2011-2012,87.3
+2012,A,0,Based on women aged 15-49 years married or in union who are currently using any contraceptives.,"DHS 2011-2012. UNFPA Global Database, 2024.",SH_FPL_INFMRH,178,F,Y15T49,PT,2025-03-10T00:00:00,2011-2012,40.6
+2012,A,0,Based on women aged 15-49 years married or in union who are currently using any contraceptives.,"DHS 2011-2012. UNFPA Global Database, 2024.",SH_FPL_INFMSR,178,F,Y15T49,PT,2025-03-10T00:00:00,2011-2012,70.8

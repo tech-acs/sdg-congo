@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Ministère du Tourisme et de l’Environnement,SG_HAZ_CMRBASEL,178,PT,2025-03-21T00:00:00,2020-2024,83.0
+2020,A,0,Ministère du Tourisme et de l’Environnement,SG_HAZ_CMRBASEL,178,PT,2025-03-21T00:00:00,2020-2024,40.0
+2025,A,0,Ministère du Tourisme et de l’Environnement,SG_HAZ_CMRBASEL,178,PT,2025-03-21T00:00:00,2020-2024,60.0
+2020,A,0,Ministere du Tourisme et de L'environnement,SG_HAZ_CMRMNMT,178,PT,2025-03-25T00:00:00,2020-2024,33.33
+2025,A,0,Ministere du Tourisme et de L'environnement,SG_HAZ_CMRMNMT,178,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,"Bureau National Ozone(BNO), Ministère  du Tourisme et de l'Environnement",SG_HAZ_CMRMNTRL,178,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,"Bureau National Ozone(BNO), Ministère  du Tourisme et de l'Environnement",SG_HAZ_CMRMNTRL,178,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,"Bureau National Ozone(BNO), Ministère  du Tourisme et de l'Environnement",SG_HAZ_CMRMNTRL,178,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,"Ministère des Affaires Etrangères, de la Coopération et de la Francophonie",SG_HAZ_CMRROTDAM,178,PT,2025-03-21T00:00:00,2020-2024,37.0
+2020,A,0,"Ministère des Affaires Etrangères, de la Coopération et de la Francophonie",SG_HAZ_CMRROTDAM,178,PT,2025-03-21T00:00:00,2020-2024,52.0
+2025,A,0,"Ministère des Affaires Etrangères, de la Coopération et de la Francophonie",SG_HAZ_CMRROTDAM,178,PT,2025-03-21T00:00:00,2020-2024,57.38
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,178,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,178,PT,2025-03-21T00:00:00,2020-2024,25.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,178,PT,2025-03-21T00:00:00,2020-2024,40.0

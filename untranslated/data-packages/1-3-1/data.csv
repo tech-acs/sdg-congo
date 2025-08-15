@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,ILO estimates based on national sources,SI_COV_PENSN,178,None,Y_GE65,None,PT,2025-03-15T00:00:00,2011,10.0
+2011,A,0,ILO estimates based on national sources,SI_COV_PENSN,178,None,Y_GE65,None,PT,2025-03-15T00:00:00,2011,22.1
+2011,A,0,ILO estimates based on national sources,SI_COV_PENSN,178,F,Y_GE65,None,PT,2025-03-15T00:00:00,2011,4.7
+2011,A,0,ILO estimates based on national sources,SI_COV_PENSN,178,M,Y_GE65,None,PT,2025-03-15T00:00:00,2011,42.4
+2005,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,178,None,None,None,PT,2025-04-29T00:00:00,2005,8.91479680965519
+2005,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,178,None,None,Q1,PT,2025-04-29T00:00:00,2005,4.88987720157569
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,178,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,0.0
+2012,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,178,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,3.9
+2019,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,178,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,14.2

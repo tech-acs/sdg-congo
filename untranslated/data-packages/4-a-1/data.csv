@@ -1,0 +1,17 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,178,AGG_2_3,PT,2025-03-05T00:00:00,2018,25.32151
+2018,A,0,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,178,ISCED11_1,PT,2025-03-05T00:00:00,2018,12.23881
+2018,A,0,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,178,ISCED11_2,PT,2025-03-05T00:00:00,2018,20.38345
+2018,A,0,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,178,ISCED11_3,PT,2025-03-05T00:00:00,2018,61.17216
+2014,A,0,UIS based on PASEC 2019 avg G2 &amp; G6 (percent of students at schools with the specified characteristic) Data extracted on 25 February 2025.,SE_ACS_ELECT,178,ISCED11_1,PT,2025-03-05T00:00:00,2019,16.22426
+2018,A,0,UIS based on PASEC 2019 avg G2 &amp; G6 (percent of students at schools with the specified characteristic) Data extracted on 25 February 2025.,SE_ACS_ELECT,178,ISCED11_1,PT,2025-03-05T00:00:00,2019,24.10448
+2019,A,0,UIS based on PASEC 2019 avg G2 &amp; G6 (percent of students at schools with the specified characteristic) Data extracted on 25 February 2025.,SE_ACS_ELECT,178,ISCED11_1,PT,2025-03-05T00:00:00,2019,33.98813
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,178,ISCED11_2,PT,2025-03-05T00:00:00,2018,35.01514
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,178,ISCED11_3,PT,2025-03-05T00:00:00,2018,79.85348
+2014,A,0,UIS based on PASEC 2019 avg G2 &amp; G6 (percent of students at schools with the specified characteristic) Data extracted on 25 February 2025.,SE_ACS_H2O,178,ISCED11_1,PT,2025-03-05T00:00:00,2019,60.62834
+2019,A,0,UIS based on PASEC 2019 avg G2 &amp; G6 (percent of students at schools with the specified characteristic) Data extracted on 25 February 2025.,SE_ACS_H2O,178,ISCED11_1,PT,2025-03-05T00:00:00,2019,54.34988
+2018,A,0,"Source: UIS Dynamic Template based on Annuaire Statistique 2017 - 2018, Annuaire Statistique 2018 (https://pdce-congo.com/wp-content/uploads/2021/10/ANNUAIRE-STATISTIQUE-2021.pdf) Data extracted on 25 February 2025.",SE_ACS_H2O,178,ISCED11_2,PT,2025-03-05T00:00:00,2018,51.79905
+2018,A,0,"Source: UIS Dynamic Template based on Annuaire Statistique 2017 - 2018, Annuaire Statistique 2018 (https://pdce-congo.com/wp-content/uploads/2021/10/ANNUAIRE-STATISTIQUE-2021.pdf) Data extracted on 25 February 2025.",SE_ACS_H2O,178,ISCED11_3,PT,2025-03-05T00:00:00,2018,72.52747
+2018,A,0,Source: UIS Dynamic Template based on Annuaire Statistique 2017 - 2018 Data extracted on 25 February 2025.,SE_ACS_SANIT,178,ISCED11_1,PT,2025-03-05T00:00:00,2018,41.6007
+2018,A,0,"Source: UIS Dynamic Template based on Annuaire Statistique 2017 - 2018, Annuaire Statistique 2018 (https://pdce-congo.com/wp-content/uploads/2021/10/ANNUAIRE-STATISTIQUE-2021.pdf) Data extracted on 25 February 2025.",SE_ACS_SANIT,178,ISCED11_2,PT,2025-03-05T00:00:00,2018,59.53836
+2018,A,0,"Source: UIS Dynamic Template based on Annuaire Statistique 2017 - 2018, Annuaire Statistique 2018 (https://pdce-congo.com/wp-content/uploads/2021/10/ANNUAIRE-STATISTIQUE-2021.pdf) Data extracted on 25 February 2025.",SE_ACS_SANIT,178,ISCED11_3,PT,2025-03-05T00:00:00,2018,80.21978

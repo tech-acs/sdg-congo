@@ -1,0 +1,23 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,0.0
+2001,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,0.0
+2002,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,0.2
+2003,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,0.5
+2004,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,1.1
+2005,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,1.5
+2006,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,2.0
+2007,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,2.8
+2008,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,4.3
+2009,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,4.5
+2010,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,5.0
+2011,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,5.6
+2012,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,6.1
+2013,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,6.6
+2014,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,7.1
+2015,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,7.6
+2016,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,8.1
+2017,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,8.7
+2020,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,24.8
+2021,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,33.3
+2022,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,37.5
+2023,A,0,ITU estimate.,IT_USE_II99,178,PT,2025-03-08T00:00:00,2023,Estimate based on the number of fixed and mobile broadband subscriptions.,38.4
